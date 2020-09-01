@@ -41,7 +41,7 @@ inputs:
 
 ## Limitations
 
-> **Telegram has a limitation for bots to send files with size 50mb at max , hence if your app build exceeds this size , it will not be delivered on Telegram.**
+> **Telegram limits bot file uploads to a maximum of 50mb, hence if your app build exceeds this size it will not be delivered on Telegram.**
 
 Alternatives that could be used:
 - Temporary Blob Storage Mechanism
