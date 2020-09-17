@@ -39,7 +39,7 @@ jobs:
 
 - Step 1: Use the following command in *nix machines to generate a dump of your keystore file.
 ```
-openssl base64 -d -A -in output.txt -out <keystorename>.jks
+openssl base64 -A < <YOUR KEY NAME>.jks | tee output.txt
 ```
 
 - Step 2: Copy the dump from output.txt and paste it in a secret and pass it to keystore param in YAML file, this will be your first secret
