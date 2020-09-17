@@ -4,8 +4,8 @@
 > Build and debug android apps with Ease.
 
 ### Resources
-- To build firebase based apps
-- To build apps with custom key sign
+- [To build firebase based apps](https://github.com/DarthBenro008/app-brickie/wiki/Firebase-and-Custom-Key-Signing)
+- [To build apps with custom key sign](https://github.com/DarthBenro008/app-brickie/wiki/Firebase-and-Custom-Key-Signing)
 - Telegram Bot - [@AppBrickieBot](https://t.me/AppBrickieBot)
 - AppBrickie Backend - [Backend and Telegram API Bot Repository](https://www.github.com/DarthBenro008/appbrickie-go)
 
