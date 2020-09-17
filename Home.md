@@ -5,7 +5,7 @@
 
 ### Resources
 - [To build firebase based apps](https://github.com/DarthBenro008/app-brickie/wiki/Firebase-and-Custom-Key-Signing)
-- [To build apps with custom key sign](https://github.com/DarthBenro008/app-brickie/wiki/Firebase-and-Custom-Key-Signing)
+- [To build apps with custom key sign](https://github.com/DarthBenro008/app-brickie/wiki/Firebase-and-Custom-Key-Signing#generating-secrets-to-enable-custom-key-signing-in-the-build)
 - Telegram Bot - [@AppBrickieBot](https://t.me/AppBrickieBot)
 - AppBrickie Backend - [Backend and Telegram API Bot Repository](https://www.github.com/DarthBenro008/appbrickie-go)
 
